@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Task Status</title>
+    <link rel="stylesheet" href="volunteerHome.css">
+</head>
+<body>
+
+    <h1>Update Task Status</h1>
+
+    <p id="menu">
+        <a href="volunteerHome.html">Home</a>
+        <a href="available-assignments.html">Available Tasks</a>
+        <a href="delivery-history.php">Delivery History</a>
+        <a href="update-status.html">Update Status</a>
+    </p>
+
+    
+    <p id="intro">Volunteers can check their assignment and select its current status.</p>
+
+    <div id="card-update">
+        <h3>Current Assignment</h3>
+        <p><b>Task ID:</b> RH101</p>
+        <p><b>Assignment:</b> Deliver Food Packages</p>
+        <p><b>Location:</b> Kurigram, Bangladesh</p>
+
+        <form action="#">
+            <label for="status">Select Task Status:</label><br>
+            <select id="status" name="status">
+                <option>Pending</option>
+                <option>In Progress</option>
+                <option>Completed</option>
+            </select><br><br>
+
+            <label for="status-note">Additional Note:</label><br>
+            <textarea id="status-note" name="note" rows="4" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Submit Status">
+            <input type="reset" value="Reset">
+        </form>
+    </div>
+
+    <p id="note">This form is for demonstration. It does not save the selected status.</p>
+    <p><a href="index.html">Back to Home</a></p>
+    <p id="footer">Relief Management Hub | Volunteer Section</p>
+
+</body>
+</html>

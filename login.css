@@ -1,0 +1,120 @@
+h1{
+    color: blue;
+    text-align: center;
+    background-color: #F1F5F9;
+    border-radius: 5px;
+}
+
+h3{
+    color: rgb(223, 9, 9);
+    text-align: center;
+}
+
+body{
+    
+     margin: 0;
+    padding: 20px;
+    background-color: rgb(90, 96, 96);
+    text-align: left;
+
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+}
+
+form{
+  width: 450px;
+    padding: 60px;
+    margin: 80px auto;
+    background-color: #5e6b68ba;
+    border-radius: 10px;
+    box-sizing: border-box;
+    
+
+    
+
+    /* background-image: url("pic3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;*/
+
+
+}
+
+
+.forget {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.forget a {
+    color: blue;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forget a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+
+label {
+    width: 100px;
+    text-align: left;
+    flex-shrink: 0;
+    display: inline-block;
+    color: azure;
+    
+   
+}
+
+input {
+    
+    
+    padding: 3px;
+    box-sizing: border-box;
+    
+}
+
+button {
+    
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: rgb(33, 33, 97);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 50px;
+    
+    
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donator Dashboard</title>
+
+    <link rel="stylesheet" href="donation.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Relief Management Hub</h1>
+        <p>Donator Dashboard</p>
+    </header>
+
+    <main>
+
+        <h2>Welcome, Donator!</h2>
+        <p class="subtitle" style="color: rgb(238, 241, 244);">Choose your preferred option</p>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>Approved Disaster Requests</h3>
+
+                <p>
+                    View a list of all approved disaster requests.
+                </p>
+
+                <button onclick="location.href='donationRequest.html'">
+                    View Requests
+                </button>
+            </div>
+
+
+            <div class="card">
+                <h3>Online Payment Donation</h3>
+
+                <p>
+                    Make an online payment donation.
+                </p>
+
+                <button onclick="location.href='donate.php'">
+                    Donate Now
+                </button>
+            </div>
+
+
+            <div class="card">
+                <h3>Donation History</h3>
+
+                <p>
+                    View my full donation history.
+                </p>
+
+                <button onclick="location.href='donationHistory.php'">
+                    View Donation History
+                </button>
+            </div>
+
+        </div>
+        <br><br>
+
+        <button onclick="loginFunction()" style="width: 50%;" >
+                    Log out
+                </button>
+
+        
+
+
+    </main>
+
+    <script src="adminHome.js">
+
+    </script>
+
+    
+
+</body>
+</html>

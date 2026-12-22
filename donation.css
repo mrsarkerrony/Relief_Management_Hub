@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --sidebar-bg: #054d3b;
+    --brand-btn: #067a5c;
+    --brand-btn-hover: #054d3b;
+    --page-bg: #f4f7f6;
+    --card-bg: #ffffff;
+    --text-primary: #0f2922;
+    --text-secondary: #5c6f68;
+    --accent-green: #009e60;
+    --accent-green-soft: #d9f5e8;
+    --border-soft: #e6ece9;
+    --danger-red: #dc2626;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--page-bg);
+    color: var(--text-primary);
+}
+
+/* Header */
+header {
+    background: linear-gradient(180deg, #065f46 0%, var(--sidebar-bg) 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(5, 77, 59, 0.14);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+/* Main section */
+main {
+    max-width: 1100px;
+    margin: 48px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: var(--sidebar-bg);
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: var(--text-secondary);
+}
+
+/* Cards */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    width: 100%;
+    max-width: 440px;
+    padding: 30px 26px;
+    border-radius: 14px;
+    border: 1px solid var(--border-soft);
+    border-bottom: 4px solid var(--accent-green);
+    box-shadow: 0 6px 18px rgba(15, 41, 34, 0.06);
+    text-align: left;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    color: var(--sidebar-bg);
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+}
+
+/* Buttons */
+button {
+    background-color: var(--brand-btn);
+    color: #ffffff;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    max-width: 440px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background-color: var(--brand-btn-hover);
+}
+
+button[onclick*="donationHome.html"] {
+    background-color: #ffffff;
+    color: var(--sidebar-bg);
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 4px 12px rgba(15, 41, 34, 0.05);
+}
+
+button[onclick*="donationHome.html"]:hover {
+    background-color: var(--accent-green-soft);
+}
+
+/* Form Controls */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: var(--text-primary);
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--brand-btn);
+    box-shadow: 0 0 0 3px rgba(6, 122, 92, 0.12);
+}
+
+label {
+    font-weight: 600;
+    color: var(--sidebar-bg);
+}
